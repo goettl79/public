@@ -28,8 +28,9 @@ Information Security Leader, Softwarearchitekt und erfahrener Teamleiter (Dipl.-
 - **ISMS nach ISO 27001:** Mitwirkung an Aufbau und Operationalisierung des Informationssicherheits-Managementsystems der ÖGK, inkl. Übernahme der Product-Owner-Rolle in der Aufbauphase.
 
 #### Innovationsmanager *(November 2020 – Mai 2025 | IT-Bereich)*
-- **KI-gestützte Betrugserkennung & Datenschutz:** Technische Leitung und stv. Projektleitung für die KI-Analyse von Vertragspartner-Abrechnungsdaten inkl. Modellvalidierung und DSGVO-konformer Verarbeitung sensibler Massendaten.
-- **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für den ÖGK-weiten Aufbau von RPA (6 Software-Roboter im Produktivbetrieb aus 40+ Anwendungsfällen); Konzeption des ersten agilen Vorgehensmodells der ÖGK (abgestimmt auf ITIL & IPMA).
+- **Projektsteuerung & Executive Reporting:** Projektsteuerung direkt bei der Generaldirektion angesiedelter Innovationsinitiativen mit direktem Executive Reporting.
+- **KI-gestützte Betrugserkennung & Datenschutz:** Technische Leitung und stv. Projektleitung für die KI-Analyse von Abrechnungsdaten inkl. Modellvalidierung und DSGVO-konformer Verarbeitung sensibler Massendaten.
+- **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für den ÖGK-weiten RPA-Aufbau (6 Produktiv-Roboter aus 40+ Anwendungsfällen); Konzeption des ersten agilen Vorgehensmodells der ÖGK (abgestimmt auf ITIL & IPMA).
 
 <div class="page-break"></div>
 
