@@ -1,77 +1,71 @@
 # Dipl.-Ing. Georg Öttl
 
-**Information Security & Risikomanagement | NIS2 & ISO 27001 | Technical Leadership, Cloud-Plattformen & KI**  
+**Information Security & Cyber Resilience Leadership | ISMS (ISO 27001), NIS2 & CRA | Risk Governance, Cloud & KI**  
 Graz, Österreich | georg.oettl@gmail.com  
 [linkedin.com/in/georgoettl](https://www.linkedin.com/in/georgoettl) | [oettl.work](https://oettl.work)
 
 ---
 
-## Kurzprofil
+## Kurzprofil & Schwerpunkte
 
-Information Security Manager, Dipl.-Ing. Telematik (TU Graz) – mit über 20 Jahren Erfahrung in Softwareentwicklung, Cloud-Plattformen und Teamleitung, mit Wurzeln in Kryptographie und IT-Sicherheit (IAIK, TU Graz) und seit 2025 im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK). Schwerpunkte sind Risikomanagement, Lieferantenanforderungen, ISMS nach ISO 27001 sowie die Umsetzung von NIS2, EU AI Act und DSGVO in einer Organisation der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte) – verbunden mit Praxis in KI-gestützter Risiko- und Betrugsanalyse sowie Security- und Compliance-Automatisierung mit KI-Agenten/LLMs.
+Information Security Leader, Softwarearchitekt und erfahrener Teamleiter (Dipl.-Ing. Telematik, TU Graz) mit über 20 Jahren Praxis an der Schnittstelle von Informationssicherheit, Cloud-Architektur und disziplinärer Führung (bis zu 15 Mitarbeitende). Verwurzelt in Kryptographie und Hardwaresicherheit am IAIK der TU Graz, heute im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK) tätig für ISMS-Aufbau nach ISO 27001, Risikomanagement sowie die Umsetzung von NIS2, RKEG, Cyber Resilience Act (CRA) und EU AI Act in einer wesentlichen Einrichtung der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte).
 
----
-
-## Schwerpunkte
-
-- **Governance & Risiko:** Risikomanagement und Risikobehandlung, Richtlinien zur Informationssicherheit, Lieferanten- und Drittparteienmanagement, Notfallmanagement, Krisenstab & Krisenübungen (S6 – IKT & Führungsunterstützung im SV-weiten Krisenstab) und BCM-ISMS-Integration, Datenschutz (DSGVO)
-- **Regulatorik & Standards:** NIS2, RKEG, Cyber Resilience Act, EU AI Act, ISO 27001 (ISMS), Kritische Infrastruktur / Wesentliche Einrichtung
-- **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Personal- und Ergebnisverantwortung in Entwicklungs- und DevOps-Teams (bis zu 15 Personen / 1–2 Teams bei Dynatrace; 10-köpfiges DevOps-Team bei BearingPoint für eine Plattform mit 200 Entwickler:innen); Projektbudgetverantwortung in Innovationsprojekten
-- **KI, Automatisierung & Technik:** Praxis in EU AI Act und DSGVO, KI-gestützte Risiko- und Betrugsanalyse, Security- und Compliance-Automatisierung (inkl. Einsatz von KI-Agenten und LLMs), Cloud- und Container-Plattformen (Kubernetes, AWS, Azure), DevOps, Kontrollen im Release-Prozess (SOX), Kryptographie und Smartcards
-
----
+- **Security Governance & Cyber Resilience:** Aufbau und Operationalisierung von ISMS (ISO 27001 Manager & Auditor), Enterprise-Risikomanagement & Risikobehandlung, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risikomanagement, Krisenstab & Notfallmanagement (S6 – IKT & Führungsunterstützung), BCM-ISMS-Integration
+- **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG, Cyber Resilience Act (CRA), EU AI Act, DSGVO, SOX-Compliance (technische Kontrollen & Release-Governance), Wesentliche Einrichtung / Kritische Infrastruktur
+- **Führung & Stakeholder-Steuerung:** Disziplinäre Personal- und Ergebnisverantwortung für Engineering- und DevOps-Teams (bis zu 15 Mitarbeitende bei Dynatrace; 10-köpfiges Plattform-Team bei BearingPoint), Projektbudgetverantwortung, Leitung einer trägerübergreifenden Arbeitsgruppe aller österreichischen Sozialversicherungsträger
+- **Cloud, KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- und Betrugsanalyse, Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Cloud- & Container-Plattformen (Kubernetes, AWS, Azure, DevOps/SRE), Kryptographie, PKI & Hardwaresicherheit
 
 ## Berufserfahrung
 
 ### Österreichische Gesundheitskasse (ÖGK)
-*November 2020 – heute | Graz / Wien*
+*November 2020 – heute | Graz / Österreich*
 
-#### Information Security Manager *(seit Mai 2025 | Büro des CISO)*
-- Planung und Umsetzung der Anforderungen aus NIS2, RKEG, Cyber Resilience Act und EU AI Act; Einführung einer neuen ÖGK-weiten Richtlinie zum Thema NIS2.
-- Funktion als S6 (IKT & Führungsunterstützung) im SV-weiten Krisenstab und bei Krisenübungen; Integration von BCM in das ISMS.
-- Leitung einer Arbeitsgruppe mit 10 Personen aus allen österreichischen Sozialversicherungsträgern; Erarbeitung der gemeinsamen Richtlinie zum Lieferantenmanagement.
-- Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement sowie weiterer Richtlinien zur Informationssicherheit; Aufbau von Abläufen zur Risikobehandlung mit den Risikoverantwortlichen in IT und Fachbereichen.
-- Einsatz von KI- und ML-Methoden zur Identifikation und Plausibilisierung von Informationssicherheitsrisiken.
-- Aufbau und Operationalisierung des Informationssicherheits-Managementsystems (ISMS nach ISO 27001), inkl. Übernahme der Product-Owner-Rolle in der Aufbauphase.
+#### Information Security Manager *(seit Mai 2025 | Büro des CISO / IT- und Unternehmenssicherheit)*
+- **Konzernweiter ISMS-Aufbau (ISO 27001):** Aufbau und Operationalisierung des unternehmensweiten Informationssicherheits-Managementsystems über IT- und Unternehmenssicherheit hinweg, inkl. Übernahme der Product-Owner-Rolle in der Aufbauphase.
+- **Regulatorische Governance (NIS2, RKEG, CRA & EU AI Act):** Planung und Umsetzung der regulatorischen Anforderungen für eine wesentliche Einrichtung der kritischen Infrastruktur (7,4 Mio. Versicherte); Einführung einer neuen ÖGK-weiten NIS2-Richtlinie.
+- **Risikomanagement & Sicherheitsrichtlinien:** Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement sowie weiterer Sicherheitsvorgaben; Aufbau verbindlicher Abläufe zur Risikobehandlung mit Risikoverantwortlichen in IT und Fachbereichen sowie KI-/ML-gestützte Plausibilisierung von Sicherheitsrisiken.
+- **Trägerübergreifende Führung & Lieferantenmanagement:** Leitung einer 10-köpfigen Arbeitsgruppe aller österreichischen Sozialversicherungsträger; Erarbeitung der gemeinsamen Richtlinie zum Lieferanten- und Drittparteien-Risikomanagement.
+- **Krisenstab & Business Continuity:** Funktion als S6 (IKT & Führungsunterstützung) im sozialversicherungsweiten Krisenstab und bei Krisenübungen; Integration des Business Continuity Managements (BCM) in das ISMS.
 
 #### Innovationsmanager *(November 2020 – Mai 2025 | IT-Bereich)*
-- **KI-gestützte Betrugserkennung:** Technische Leitung und stv. Projektleitung für die Analyse von Abrechnungsdaten von Vertragspartnern, einschließlich Modellprüfung und datenschutzkonformer Verarbeitung sensibler Daten.
-- **Robotic Process Automation:** Projektleitung mit Budgetverantwortung für den Aufbau von RPA; 6 Software-Roboter im Produktivbetrieb, ausgewählt aus über 40 Anwendungsfällen.
-- **Agiles Vorgehensmodell:** Konzept für agiles Arbeiten, abgestimmt auf die bestehenden ITIL- und IPMA-Prozesse.
+- **KI-gestützte Betrugserkennung & Datenschutz:** Technische Leitung und stv. Projektleitung für die KI-Analyse von Vertragspartner-Abrechnungsdaten inkl. Modellvalidierung und DSGVO-konformer Verarbeitung sensibler Massendaten.
+- **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für den konzernweiten Aufbau von RPA (6 Software-Roboter im Produktivbetrieb aus 40+ Anwendungsfällen); Konzeption des ersten agilen Vorgehensmodells der ÖGK (abgestimmt auf ITIL & IPMA).
+
+<div class="page-break"></div>
 
 ### Dynatrace
 #### Development Team Lead *(März 2019 – April 2020 | Graz)*
-- Aufbau und Leitung von zeitweise zwei Entwicklungsteams mit in Summe bis zu 15 Personen am Standort Graz (Personal- und Ergebnisverantwortung).
-- Umsetzung technischer Kontrollen, Freigabeprozesse und Dokumentation für das SOX-Audit rund um den Börsengang an der NYSE.
+- **Standort- & Teamführung:** Aufbau und disziplinäre Leitung von bis zu zwei agilen Entwicklungsteams (bis zu 15 Software Engineers, Personal- und Ergebnisverantwortung) am Standort Graz sowie standortübergreifende Koordination (Graz, Linz, Detroit, Gdańsk).
+- **SOX-Compliance & Cloud-Architektur:** Umsetzung technischer Compliance-Kontrollen, Release-Freigabeprozesse und Audit-Dokumentation für das US-SOX-Audit im Zuge des Börsengangs (NYSE IPO); Aufbau von Microservices auf Kubernetes und AWS.
+
+### ALP.Lab GmbH
+#### Lead Product Developer & Product Manager *(März 2018 – Februar 2019 | Graz)*
+- **Cloud-Datenplattform & DSGVO-Anonymisierung:** End-to-End-Verantwortung für Architektur, Aufbau und Cloud-Governance einer Datenplattform (Microsoft Azure) für automatisiertes Fahren inkl. DSGVO-konformer Video- und Telemetrie-Anonymisierung.
+- **Konsortiale Daten-Governance:** Abstimmung technischer Standards, REST-APIs und organisationsübergreifender Datenflüsse mit den Industriepartnern **Magna Steyr, AVL List, Virtual Vehicle** und **Joanneum Research**.
 
 ### BearingPoint
 #### Development Team Lead / DevOps Enablement Lead *(Oktober 2010 – Februar 2018 | Graz)*
-- Leitung eines 10-köpfigen DevOps-Teams mit Personal- und Ergebnisverantwortung für Aufbau und Betrieb einer konzernweiten DevOps-Plattform für 200 Entwickler:innen; Betrieb und Migration von mehr als 120 Services. Davor Senior Engineer und Technical Lead für Integrationsprojekte in Telekommunikation und Mautsystemen.
+- **Plattform-Führung:** Disziplinäre Personal- und Ergebnisverantwortung für ein 10-köpfiges DevOps-Team; Aufbau und Betrieb einer konzernweiten DevOps- und Container-Plattform für 200 Entwickler:innen sowie Migration und Betrieb von über 120 Services. Davor Senior Engineer und Technical Lead für Integrationslösungen in Telekommunikation und Mautsystemen.
 
-### Frühere Stationen
-- **DCCS IT Business Solutions** *(2020)*: Lead Developer & Softwarearchitekt
-- **ALP.Lab GmbH** *(2018 – 2019)*: Produktverantwortung für eine Cloud-Datenplattform mit DSGVO-konformer Anonymisierung von Fahrzeugdaten
-- **TU Graz und Know-Center** *(2006 – 2010)*: Forschung und Softwareentwicklung im Bereich Natural Language Processing (NLP), Data Mining und Information Retrieval; Mitarbeit an EU-Forschungsprojekten
-- **IAIK TU Graz und XiTrust** *(2003 – 2006)*: Projektmitarbeit im Team von Univ.-Prof. Stefan Mangard (Seitenkanalangriffe/DPA auf AES und Smartcards), Java-Kryptographie (JCE/Bürgerkarte), Tutor für Netzwerksicherheit; bei XiTrust S/MIME-Proxy (KELAG)
+### Weitere & frühere Stationen (Graz)
+- **DCCS IT Business Solutions** *(2020)*: Lead Developer & Softwarearchitekt – Enterprise-Modernisierung und Entwurf einer Container-Architektur für einen deutschen Automobilhersteller unter Industriesicherheitsstandards.
+- **TU Graz & Know-Center** *(2006 – 2010)*: Wissenschaftlicher Mitarbeiter & Softwarearchitekt (NLP, Data Mining, EU-Forschungsprojekte; Mitakquise von ~400.000 € Forschungsförderung).
+- **IAIK TU Graz & XiTrust Secure Technologies** *(2003 – 2006)*: Projektmitarbeiter für IT-Sicherheit im Team von Univ.-Prof. Stefan Mangard (Seitenkanalangriffe/DPA auf Smartcards & AES), Java-Kryptographie (JCE, FIPS-Hardware, Bürgerkarte) und Tutor für Netzwerksicherheit; bei XiTrust Entwicklung eines S/MIME-E-Mail-Security-Proxys (KELAG) und E-Signatur-Architekturen.
 
----
+## Zertifizierungen & Weiterbildung
 
-## Zertifizierungen
-
-- **ISO 27001 ISMS Manager & Auditor** *(TÜV)*
-- **Risikomanager** *(TÜV, in Ausbildung)*
-- **Certified Agile Test Driven Development (TDD)**
-- Verhandeln nach Harvard *(Coverdale)* | Performance Management & Coaching *(Infonova)*
-
----
+- **ISO 27001 ISMS Manager & Auditor** *(TÜV)* | **Risikomanager** *(TÜV, in Ausbildung)*
+- **Leadership & Governance:** Verhandeln nach Harvard *(Coverdale)* | Performance Management & Coaching *(Infonova)* | EU-Forschungsprojekte beantragen & durchführen *(TU Graz)* | Certified Agile TDD
 
 ## Ausbildung
 
-- **Dipl.-Ing. Telematik (Computer Engineering)** *(1999 – 2008)*, Technische Universität Graz. Schwerpunkt Informationssicherheit und Kryptographie (IAIK, u. a. Kryptographie bei Prof. Vincent Rijmen sowie Projektmitarbeit bei Univ.-Prof. Stefan Mangard); weitere Schwerpunkte: Wissensmanagement, Signalverarbeitung.
-- **Auslandsstudium** *(2004)*, NTNU Trondheim (Norwegen)
+- **Dipl.-Ing. Telematik (Computer Engineering)** *(1999 – 2008)*, Technische Universität Graz – Schwerpunkt Informationssicherheit & Kryptographie am IAIK (Vorlesungen bei AES-Miterfinder Prof. Vincent Rijmen, Forschung & Seminararbeit zu Seitenkanalattacken bei Univ.-Prof. Stefan Mangard) sowie Wissensmanagement & Angewandte KI.
+- **Auslandsstudium Computer & Information Sciences** *(2004)*, NTNU Trondheim (Norwegen)
 
----
+## Ausgewählte Vorträge & Publikationen
+
+- *„Analyze Prometheus Metrics like a Data Scientist“* (PromCon München, 2017) | *„Softwaremonitoring mit Prometheus“* (JAX, 2017) | *„DevOps mal ganz praktisch“* (JAXenter, 2016) | Workshop *„Ich baue dir deinen Container selbst“* (Grazer Linuxtage, 2016)
 
 ## Sprachen
 
-**Deutsch:** Muttersprache | **Englisch:** fließend | **Französisch:** Grundkenntnisse (A2)
+**Deutsch:** Muttersprache | **Englisch:** Fließend (Full Professional Proficiency) | **Französisch:** Grundkenntnisse (A2)
