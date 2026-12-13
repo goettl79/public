@@ -14,9 +14,9 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 ## Schwerpunkte
 
-- **Governance & Risiko:** Risikomanagement und Risikobehandlung, Richtlinien zur Informationssicherheit, Lieferanten- und Drittparteienmanagement, Datenschutz (DSGVO)
+- **Governance & Risiko:** Risikomanagement und Risikobehandlung, Richtlinien zur Informationssicherheit, Lieferanten- und Drittparteienmanagement, Notfallmanagement, Krisenübungen und BCM-ISMS-Integration, Datenschutz (DSGVO)
 - **Regulatorik & Standards:** NIS2, RKEG, Cyber Resilience Act, EU AI Act, ISO 27001 (ISMS), kritische Infrastruktur (KRITIS)
-- **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Teamleitung in Entwicklung und Plattformbetrieb (bis zu 10 Personen)
+- **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Personal- und Ergebnisverantwortung in Entwicklungs- und DevOps-Teams (bis zu 10 Personen, konzernweites DevOps für 300 Entwickler:innen und 100 im Betrieb); Projektbudgetverantwortung in Innovationsprojekten
 - **Technischer Hintergrund:** Cloud- und Container-Plattformen (Kubernetes, AWS, Azure), DevOps, Kontrollen im Release-Prozess (SOX), Kryptographie und Smartcards
 
 ---
@@ -27,30 +27,31 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 *November 2020 – heute | Graz / Wien*
 
 #### Information Security Manager *(seit Mai 2025 | Büro des CISO)*
-- Planung und Umsetzung der Anforderungen aus NIS2, RKEG, Cyber Resilience Act und EU AI Act.
+- Planung und Umsetzung der Anforderungen aus NIS2, RKEG, Cyber Resilience Act und EU AI Act; Einführung einer neuen ÖGK-weiten Richtlinie zum Thema NIS2.
+- Teilnahme an Notfallmanagement und Krisenübungen; Mitarbeit an der Integration des Business Continuity Management (BCM) in das ISMS.
 - Leitung einer Arbeitsgruppe mit 10 Personen aus allen österreichischen Sozialversicherungsträgern; Erarbeitung der gemeinsamen Richtlinie zum Lieferantenmanagement.
-- Erstellung und Vereinheitlichung von Richtlinien zur Informationssicherheit; Aufbau von Abläufen zur Risikobehandlung gemeinsam mit den Risikoverantwortlichen in IT und Fachbereichen.
+- Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement *(in Freigabe)* sowie weiterer Richtlinien zur Informationssicherheit; Aufbau von Abläufen zur Risikobehandlung mit den Risikoverantwortlichen in IT und Fachbereichen.
 - Von Mai 2025 bis August 2026 Product Owner für das Informationssicherheits-Managementsystem (ISMS, ISO 27001).
 
 #### Innovationsmanager *(November 2020 – Mai 2025 | Geschäftsbereich 4, FB-IT)*
 - **KI-gestützte Betrugserkennung (VPK-KI):** Technische Leitung und stv. Projektleitung für die Analyse von Abrechnungsdaten von Vertragspartnern, einschließlich Modellprüfung und datenschutzkonformer Verarbeitung sensibler Daten.
-- **Robotic Process Automation:** Projektleitung für den Aufbau von RPA; 6 Software-Roboter im Produktivbetrieb, ausgewählt aus über 40 Anwendungsfällen.
+- **Robotic Process Automation:** Projektleitung mit Budgetverantwortung für den Aufbau von RPA; 6 Software-Roboter im Produktivbetrieb, ausgewählt aus über 40 Anwendungsfällen.
 - **Digitale Fabrik:** Konzept für agiles Arbeiten, abgestimmt auf die bestehenden ITIL- und IPMA-Prozesse.
 
 ### Dynatrace
 #### Development Team Lead *(März 2019 – April 2020 | Graz)*
-- Aufbau und Leitung eines Entwicklungsteams mit bis zu 10 Personen am Standort Graz.
+- Aufbau und Leitung eines Entwicklungsteams mit bis zu 10 Personen am Standort Graz (Personal- und Ergebnisverantwortung).
 - Umsetzung technischer Kontrollen, Freigabeprozesse und Dokumentation für das SOX-Audit rund um den Börsengang an der NYSE.
 
 ### BearingPoint
 #### Development Team Lead / DevOps Enablement Lead *(Oktober 2010 – Februar 2018 | Graz)*
-- Leitung eines Plattform-Teams mit rund 10 Personen: Betrieb und Migration von mehr als 120 Services für über 200 Entwickler:innen. Davor Senior Engineer und Technical Lead für Integrationsprojekte bei Kunden aus Telekommunikation und Mautsystemen.
+- Leitung eines 10-köpfigen DevOps-Teams mit Personal- und Ergebnisverantwortung, das DevOps für die gesamte Konzern-IT bündelte (300 Entwickler:innen, 100 im Betrieb); Betrieb und Migration von mehr als 120 Services. Davor Senior Engineer und Technical Lead für Integrationsprojekte in Telekommunikation und Mautsystemen.
 
 ### Frühere Stationen
 - **DCCS IT Business Solutions** *(2020)*: Lead Developer & Softwarearchitekt
 - **ALP.Lab GmbH** *(2018 – 2019)*: Produktverantwortung für eine Cloud-Datenplattform mit DSGVO-konformer Anonymisierung von Fahrzeugdaten
 - **TU Graz und Know-Center** *(2006 – 2010)*: Forschung und Softwareentwicklung, Mitarbeit an einem EU-Projekt
-- **IAIK TU Graz und XiTrust** *(2003 – 2006)*: Forschung zu Seitenkanalangriffen auf Smartcards, Java-Kryptographie, S/MIME-Proxy
+- **IAIK TU Graz und XiTrust** *(2003 – 2006)*: Projektmitarbeit im Team von Univ.-Prof. Stefan Mangard (Seitenkanalangriffe/DPA auf AES und Smartcards), Java-Kryptographie (JCE/Bürgerkarte), Tutor für Netzwerksicherheit; bei XiTrust S/MIME-Proxy (KELAG)
 
 ---
 
@@ -65,7 +66,7 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 ## Ausbildung
 
-- **Dipl.-Ing. Telematik (Computer Engineering)** *(1999 – 2008)*, Technische Universität Graz. Schwerpunkte: Informationssicherheit und Kryptographie, Wissensmanagement, Signalverarbeitung.
+- **Dipl.-Ing. Telematik (Computer Engineering)** *(1999 – 2008)*, Technische Universität Graz. Schwerpunkt Informationssicherheit und Kryptographie (IAIK, u. a. Kryptographie bei Prof. Vincent Rijmen sowie Projektmitarbeit bei Univ.-Prof. Stefan Mangard); weitere Schwerpunkte: Wissensmanagement, Signalverarbeitung.
 - **Auslandsstudium** *(2004)*, NTNU Trondheim (Norwegen)
 
 ---
