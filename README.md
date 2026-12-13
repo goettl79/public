@@ -1,7 +1,7 @@
-# Dipl.-Ing. Georg Öttl — Public Profile & CV
+# Dipl.-Ing. Georg Öttl
 
-**Security & Risk Governance | Technical Leadership | Cyber Resilience (NIS2, ISO 27001) | Cloud Architecture & Compliance-as-Code | Dipl.-Ing. TU Graz**
+Information Security Manager, Graz. Dieses Repository enthält meinen Lebenslauf und die Webseite [oettl.work](https://oettl.work).
 
-- 🌐 **Website:** [oettl.work](https://oettl.work)
-- 📄 **Executive CV (PDF):** [oettl.work/cv.pdf](https://oettl.work/cv.pdf)
-- 💼 **LinkedIn:** [linkedin.com/in/georgoettl](https://www.linkedin.com/in/georgoettl)
+- Webseite: [oettl.work](https://oettl.work)
+- Lebenslauf (PDF): [oettl.work/cv.pdf](https://oettl.work/cv.pdf)
+- LinkedIn: [linkedin.com/in/georgoettl](https://www.linkedin.com/in/georgoettl)
