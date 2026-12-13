@@ -8,16 +8,16 @@ Graz, Österreich | georg.oettl@gmail.com
 
 ## Kurzprofil
 
-Information Security Manager im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK), Dipl.-Ing. Telematik (TU Graz). Über 20 Jahre Erfahrung in Softwareentwicklung, Cloud-Plattformen und Teamleitung, seit 2025 in der Informationssicherheit. Schwerpunkte sind Risikomanagement, Lieferantenanforderungen, ISMS nach ISO 27001 und die Umsetzung von NIS2 in einer Organisation der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte) – kombiniert mit aktivem Coding mit KI-Agenten/LLMs und Hintergrund in Natural Language Processing (NLP).
+Information Security Manager, Dipl.-Ing. Telematik (TU Graz) – mit über 20 Jahren Erfahrung in Softwareentwicklung, Cloud-Plattformen und Teamleitung, mit Wurzeln in Kryptographie und IT-Sicherheit (IAIK, TU Graz) und seit 2025 im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK). Schwerpunkte sind Risikomanagement, Lieferantenanforderungen, ISMS nach ISO 27001 sowie die Umsetzung von NIS2, EU AI Act und DSGVO in einer Organisation der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte) – verbunden mit Praxis in KI-gestützter Risiko- und Betrugsanalyse sowie Security- und Compliance-Automatisierung mit KI-Agenten/LLMs.
 
 ---
 
 ## Schwerpunkte
 
-- **Governance & Risiko:** Risikomanagement und Risikobehandlung, Richtlinien zur Informationssicherheit, Lieferanten- und Drittparteienmanagement, Notfallmanagement, Krisenübungen und BCM-ISMS-Integration, Datenschutz (DSGVO)
-- **Regulatorik & Standards:** NIS2, RKEG, Cyber Resilience Act, EU AI Act, ISO 27001 (ISMS), kritische Infrastruktur (KRITIS)
+- **Governance & Risiko:** Risikomanagement und Risikobehandlung, Richtlinien zur Informationssicherheit, Lieferanten- und Drittparteienmanagement, Notfallmanagement, Krisenstab & Krisenübungen (S6 – IKT & Führungsunterstützung im SV-weiten Krisenstab) und BCM-ISMS-Integration, Datenschutz (DSGVO)
+- **Regulatorik & Standards:** NIS2, RKEG, Cyber Resilience Act, EU AI Act, ISO 27001 (ISMS), Kritische Infrastruktur / Wesentliche Einrichtung
 - **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Personal- und Ergebnisverantwortung in Entwicklungs- und DevOps-Teams (bis zu 15 Personen / 1–2 Teams bei Dynatrace; 10-köpfiges DevOps-Team bei BearingPoint für eine Plattform mit 200 Entwickler:innen); Projektbudgetverantwortung in Innovationsprojekten
-- **Technischer Hintergrund & KI:** Aktives Coding mit KI-Agenten und Large Language Models (LLMs), Hintergrund und frühere Arbeiten im Bereich Natural Language Processing (NLP), Cloud- und Container-Plattformen (Kubernetes, AWS, Azure), DevOps, Kontrollen im Release-Prozess (SOX), Kryptographie und Smartcards
+- **KI, Automatisierung & Technik:** Praxis in EU AI Act und DSGVO, KI-gestützte Risiko- und Betrugsanalyse, Security- und Compliance-Automatisierung (inkl. Einsatz von KI-Agenten und LLMs), Cloud- und Container-Plattformen (Kubernetes, AWS, Azure), DevOps, Kontrollen im Release-Prozess (SOX), Kryptographie und Smartcards
 
 ---
 
@@ -28,16 +28,16 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 #### Information Security Manager *(seit Mai 2025 | Büro des CISO)*
 - Planung und Umsetzung der Anforderungen aus NIS2, RKEG, Cyber Resilience Act und EU AI Act; Einführung einer neuen ÖGK-weiten Richtlinie zum Thema NIS2.
-- Teilnahme an Notfallmanagement und Krisenübungen; Mitarbeit an der Integration des Business Continuity Management (BCM) in das ISMS.
+- Funktion als S6 (IKT & Führungsunterstützung) im SV-weiten Krisenstab und bei Krisenübungen; Integration von BCM in das ISMS.
 - Leitung einer Arbeitsgruppe mit 10 Personen aus allen österreichischen Sozialversicherungsträgern; Erarbeitung der gemeinsamen Richtlinie zum Lieferantenmanagement.
-- Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement *(in Freigabe)* sowie weiterer Richtlinien zur Informationssicherheit; Aufbau von Abläufen zur Risikobehandlung mit den Risikoverantwortlichen in IT und Fachbereichen.
+- Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement sowie weiterer Richtlinien zur Informationssicherheit; Aufbau von Abläufen zur Risikobehandlung mit den Risikoverantwortlichen in IT und Fachbereichen.
 - Einsatz von KI- und ML-Methoden zur Identifikation und Plausibilisierung von Informationssicherheitsrisiken.
-- Von Mai 2025 bis August 2026 Product Owner für das Informationssicherheits-Managementsystem (ISMS, ISO 27001).
+- Aufbau und Operationalisierung des Informationssicherheits-Managementsystems (ISMS nach ISO 27001), inkl. Übernahme der Product-Owner-Rolle in der Aufbauphase.
 
-#### Innovationsmanager *(November 2020 – Mai 2025 | Geschäftsbereich 4, FB-IT)*
-- **KI-gestützte Betrugserkennung (VPK-KI):** Technische Leitung und stv. Projektleitung für die Analyse von Abrechnungsdaten von Vertragspartnern, einschließlich Modellprüfung und datenschutzkonformer Verarbeitung sensibler Daten.
+#### Innovationsmanager *(November 2020 – Mai 2025 | IT-Bereich)*
+- **KI-gestützte Betrugserkennung:** Technische Leitung und stv. Projektleitung für die Analyse von Abrechnungsdaten von Vertragspartnern, einschließlich Modellprüfung und datenschutzkonformer Verarbeitung sensibler Daten.
 - **Robotic Process Automation:** Projektleitung mit Budgetverantwortung für den Aufbau von RPA; 6 Software-Roboter im Produktivbetrieb, ausgewählt aus über 40 Anwendungsfällen.
-- **Digitale Fabrik:** Konzept für agiles Arbeiten, abgestimmt auf die bestehenden ITIL- und IPMA-Prozesse.
+- **Agiles Vorgehensmodell:** Konzept für agiles Arbeiten, abgestimmt auf die bestehenden ITIL- und IPMA-Prozesse.
 
 ### Dynatrace
 #### Development Team Lead *(März 2019 – April 2020 | Graz)*
@@ -58,8 +58,8 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 ## Zertifizierungen
 
-- **ISO 27001 ISMS Manager:in & Auditor:in** *(TÜV)*
-- **Risikomanager:in** *(TÜV, in Ausbildung)*
+- **ISO 27001 ISMS Manager & Auditor** *(TÜV)*
+- **Risikomanager** *(TÜV, in Ausbildung)*
 - **Certified Agile Test Driven Development (TDD)**
 - Verhandeln nach Harvard *(Coverdale)* | Performance Management & Coaching *(Infonova)*
 
