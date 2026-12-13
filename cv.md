@@ -8,9 +8,9 @@ Graz, Österreich | georg.oettl@gmail.com
 
 ## Kurzprofil & Schwerpunkte
 
-Information Security Leader, Softwarearchitekt und erfahrener Teamleiter (Dipl.-Ing. Telematik, TU Graz) mit über 20 Jahren Praxis an der Schnittstelle von Informationssicherheit, Cloud-Architektur und disziplinärer Führung (bis zu 15 Mitarbeitende). Verwurzelt in Kryptographie und Hardwaresicherheit am IAIK der TU Graz, heute im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK) tätig für ISMS-Aufbau nach ISO 27001, Risikomanagement sowie die Umsetzung von NIS2, RKEG, Cyber Resilience Act (CRA) und EU AI Act in einer wesentlichen Einrichtung der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte).
+Information Security Leader, Softwarearchitekt und erfahrener Teamleiter (Dipl.-Ing. Telematik, TU Graz) mit über 20 Jahren Praxis an der Schnittstelle von Informationssicherheit, Cloud-Architektur und disziplinärer Führung (bis zu 15 Mitarbeitende). Verwurzelt in Kryptographie und Hardwaresicherheit am IAIK der TU Graz, heute im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK) verantwortlich für das Informationssicherheits-Risikomanagement im ISMS (ISO 27001) sowie tätig in der Umsetzung von NIS2, RKEG, Cyber Resilience Act (CRA) und EU AI Act in einer wesentlichen Einrichtung der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte).
 
-- **Security Governance & Cyber Resilience:** Aufbau und Operationalisierung von ISMS (ISO 27001 Manager & Auditor), Enterprise-Risikomanagement & Risikobehandlung, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risikomanagement, Krisenstab & Notfallmanagement (S6 – IKT & Führungsunterstützung), BCM-ISMS-Integration
+- **Security Governance & Risikomanagement:** Verantwortung für Informationssicherheits-Risikomanagement und Risikobehandlung im ISMS (ISO 27001 Manager & Auditor), Mitwirkung am ISMS-Aufbau, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risikomanagement, Krisenstab & Notfallmanagement (S6 – IKT & Führungsunterstützung), BCM-ISMS-Integration
 - **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG, Cyber Resilience Act (CRA), EU AI Act, DSGVO, SOX-Compliance (technische Kontrollen & Release-Governance), Wesentliche Einrichtung / Kritische Infrastruktur
 - **Führung & Stakeholder-Steuerung:** Disziplinäre Personal- und Ergebnisverantwortung für Engineering- und DevOps-Teams (bis zu 15 Mitarbeitende bei Dynatrace; 10-köpfiges Plattform-Team bei BearingPoint), Projektbudgetverantwortung, Leitung einer trägerübergreifenden Arbeitsgruppe aller österreichischen Sozialversicherungsträger
 - **Cloud, KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- und Betrugsanalyse, Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Cloud- & Container-Plattformen (Kubernetes, AWS, Azure, DevOps/SRE), Kryptographie, PKI & Hardwaresicherheit
@@ -20,16 +20,16 @@ Information Security Leader, Softwarearchitekt und erfahrener Teamleiter (Dipl.-
 ### Österreichische Gesundheitskasse (ÖGK)
 *November 2020 – heute | Graz / Österreich*
 
-#### Information Security Manager *(seit Mai 2025 | Büro des CISO / IT- und Unternehmenssicherheit)*
-- **Konzernweiter ISMS-Aufbau (ISO 27001):** Aufbau und Operationalisierung des unternehmensweiten Informationssicherheits-Managementsystems über IT- und Unternehmenssicherheit hinweg, inkl. Übernahme der Product-Owner-Rolle in der Aufbauphase.
-- **Regulatorische Governance (NIS2, RKEG, CRA & EU AI Act):** Planung und Umsetzung der regulatorischen Anforderungen für eine wesentliche Einrichtung der kritischen Infrastruktur (7,4 Mio. Versicherte); Einführung einer neuen ÖGK-weiten NIS2-Richtlinie.
-- **Risikomanagement & Sicherheitsrichtlinien:** Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement sowie weiterer Sicherheitsvorgaben; Aufbau verbindlicher Abläufe zur Risikobehandlung mit Risikoverantwortlichen in IT und Fachbereichen sowie KI-/ML-gestützte Plausibilisierung von Sicherheitsrisiken.
+#### Information Security Manager *(seit Mai 2025 | Büro des CISO)*
+- **Informationssicherheits-Risikomanagement:** Verantwortung für das InfoSec-Risikomanagement im ISMS; Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement sowie weiterer Sicherheitsrichtlinien, Aufbau verbindlicher Abläufe zur Risikobehandlung mit Risikoverantwortlichen in IT und Fachbereichen sowie KI-/ML-gestützte Plausibilisierung von Sicherheitsrisiken.
+- **Regulatorik (NIS2, RKEG, CRA & EU AI Act):** Planung und Umsetzung regulatorischer Sicherheitsanforderungen für eine wesentliche Einrichtung der kritischen Infrastruktur (7,4 Mio. Versicherte); Einführung einer neuen ÖGK-weiten NIS2-Richtlinie.
 - **Trägerübergreifende Führung & Lieferantenmanagement:** Leitung einer 10-köpfigen Arbeitsgruppe aller österreichischen Sozialversicherungsträger; Erarbeitung der gemeinsamen Richtlinie zum Lieferanten- und Drittparteien-Risikomanagement.
 - **Krisenstab & Business Continuity:** Funktion als S6 (IKT & Führungsunterstützung) im sozialversicherungsweiten Krisenstab und bei Krisenübungen; Integration des Business Continuity Managements (BCM) in das ISMS.
+- **ISMS nach ISO 27001:** Mitwirkung an Aufbau und Operationalisierung des Informationssicherheits-Managementsystems der ÖGK, inkl. Übernahme der Product-Owner-Rolle in der Aufbauphase.
 
 #### Innovationsmanager *(November 2020 – Mai 2025 | IT-Bereich)*
 - **KI-gestützte Betrugserkennung & Datenschutz:** Technische Leitung und stv. Projektleitung für die KI-Analyse von Vertragspartner-Abrechnungsdaten inkl. Modellvalidierung und DSGVO-konformer Verarbeitung sensibler Massendaten.
-- **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für den konzernweiten Aufbau von RPA (6 Software-Roboter im Produktivbetrieb aus 40+ Anwendungsfällen); Konzeption des ersten agilen Vorgehensmodells der ÖGK (abgestimmt auf ITIL & IPMA).
+- **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für den ÖGK-weiten Aufbau von RPA (6 Software-Roboter im Produktivbetrieb aus 40+ Anwendungsfällen); Konzeption des ersten agilen Vorgehensmodells der ÖGK (abgestimmt auf ITIL & IPMA).
 
 <div class="page-break"></div>
 
