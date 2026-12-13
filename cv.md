@@ -1,6 +1,6 @@
 # Dipl.-Ing. Georg Öttl
 
-**Security & Risk Governance | Technical Leadership | Cyber Resilience (NIS2, ISO 27001) | Cloud Architecture & Compliance-as-Code**  
+**Information Security & Risikomanagement | NIS2 & ISO 27001 | Technical Leadership, Cloud-Plattformen & KI**  
 Graz, Österreich | georg.oettl@gmail.com  
 [linkedin.com/in/georgoettl](https://www.linkedin.com/in/georgoettl) | [oettl.work](https://oettl.work)
 
@@ -8,7 +8,7 @@ Graz, Österreich | georg.oettl@gmail.com
 
 ## Kurzprofil
 
-Information Security Manager im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK), Dipl.-Ing. Telematik (TU Graz). Über 20 Jahre Erfahrung in Softwareentwicklung, Cloud-Plattformen und Teamleitung, seit 2025 in der Informationssicherheit. Schwerpunkte sind Risikomanagement, Lieferantenanforderungen, ISMS nach ISO 27001 und die Umsetzung von NIS2 in einer Organisation der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte).
+Information Security Manager im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK), Dipl.-Ing. Telematik (TU Graz). Über 20 Jahre Erfahrung in Softwareentwicklung, Cloud-Plattformen und Teamleitung, seit 2025 in der Informationssicherheit. Schwerpunkte sind Risikomanagement, Lieferantenanforderungen, ISMS nach ISO 27001 und die Umsetzung von NIS2 in einer Organisation der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte) – kombiniert mit aktivem Coding mit KI-Agenten/LLMs und Hintergrund in Natural Language Processing (NLP).
 
 ---
 
@@ -16,8 +16,8 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 - **Governance & Risiko:** Risikomanagement und Risikobehandlung, Richtlinien zur Informationssicherheit, Lieferanten- und Drittparteienmanagement, Notfallmanagement, Krisenübungen und BCM-ISMS-Integration, Datenschutz (DSGVO)
 - **Regulatorik & Standards:** NIS2, RKEG, Cyber Resilience Act, EU AI Act, ISO 27001 (ISMS), kritische Infrastruktur (KRITIS)
-- **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Personal- und Ergebnisverantwortung in Entwicklungs- und DevOps-Teams (bis zu 15 Personen / 1–2 Teams; konzernweites DevOps für 300 Entwickler:innen und 100 im Betrieb); Projektbudgetverantwortung in Innovationsprojekten
-- **Technischer Hintergrund:** Cloud- und Container-Plattformen (Kubernetes, AWS, Azure), DevOps, Kontrollen im Release-Prozess (SOX), Kryptographie und Smartcards
+- **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Personal- und Ergebnisverantwortung in Entwicklungs- und DevOps-Teams (bis zu 15 Personen / 1–2 Teams bei Dynatrace; 10-köpfiges DevOps-Team bei BearingPoint für eine Plattform mit 200 Entwickler:innen); Projektbudgetverantwortung in Innovationsprojekten
+- **Technischer Hintergrund & KI:** Aktives Coding mit KI-Agenten und Large Language Models (LLMs), Hintergrund und frühere Arbeiten im Bereich Natural Language Processing (NLP), Cloud- und Container-Plattformen (Kubernetes, AWS, Azure), DevOps, Kontrollen im Release-Prozess (SOX), Kryptographie und Smartcards
 
 ---
 
@@ -31,6 +31,7 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 - Teilnahme an Notfallmanagement und Krisenübungen; Mitarbeit an der Integration des Business Continuity Management (BCM) in das ISMS.
 - Leitung einer Arbeitsgruppe mit 10 Personen aus allen österreichischen Sozialversicherungsträgern; Erarbeitung der gemeinsamen Richtlinie zum Lieferantenmanagement.
 - Erstellung der ÖGK-weiten Richtlinie zum InfoSec-Risikomanagement *(in Freigabe)* sowie weiterer Richtlinien zur Informationssicherheit; Aufbau von Abläufen zur Risikobehandlung mit den Risikoverantwortlichen in IT und Fachbereichen.
+- Einsatz von KI- und ML-Methoden zur Identifikation und Plausibilisierung von Informationssicherheitsrisiken.
 - Von Mai 2025 bis August 2026 Product Owner für das Informationssicherheits-Managementsystem (ISMS, ISO 27001).
 
 #### Innovationsmanager *(November 2020 – Mai 2025 | Geschäftsbereich 4, FB-IT)*
@@ -45,12 +46,12 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 ### BearingPoint
 #### Development Team Lead / DevOps Enablement Lead *(Oktober 2010 – Februar 2018 | Graz)*
-- Leitung eines 10-köpfigen DevOps-Teams mit Personal- und Ergebnisverantwortung, das DevOps für die gesamte Konzern-IT bündelte (300 Entwickler:innen, 100 im Betrieb); Betrieb und Migration von mehr als 120 Services. Davor Senior Engineer und Technical Lead für Integrationsprojekte in Telekommunikation und Mautsystemen.
+- Leitung eines 10-köpfigen DevOps-Teams mit Personal- und Ergebnisverantwortung für Aufbau und Betrieb einer konzernweiten DevOps-Plattform für 200 Entwickler:innen; Betrieb und Migration von mehr als 120 Services. Davor Senior Engineer und Technical Lead für Integrationsprojekte in Telekommunikation und Mautsystemen.
 
 ### Frühere Stationen
 - **DCCS IT Business Solutions** *(2020)*: Lead Developer & Softwarearchitekt
 - **ALP.Lab GmbH** *(2018 – 2019)*: Produktverantwortung für eine Cloud-Datenplattform mit DSGVO-konformer Anonymisierung von Fahrzeugdaten
-- **TU Graz und Know-Center** *(2006 – 2010)*: Forschung und Softwareentwicklung, Mitarbeit an einem EU-Projekt
+- **TU Graz und Know-Center** *(2006 – 2010)*: Forschung und Softwareentwicklung im Bereich Natural Language Processing (NLP), Data Mining und Information Retrieval; Mitarbeit an EU-Forschungsprojekten
 - **IAIK TU Graz und XiTrust** *(2003 – 2006)*: Projektmitarbeit im Team von Univ.-Prof. Stefan Mangard (Seitenkanalangriffe/DPA auf AES und Smartcards), Java-Kryptographie (JCE/Bürgerkarte), Tutor für Netzwerksicherheit; bei XiTrust S/MIME-Proxy (KELAG)
 
 ---
