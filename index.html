@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Lebenslauf und Portfolio von Dipl.-Ing. Georg Öttl (TU Graz) — Security & Risk Governance, Technical Leadership, Cyber Resilience (NIS2, ISO 27001), Cloud Architecture & Compliance-as-Code. Über 20 Jahre Erfahrung in IT-Sicherheit, Plattform-Engineering, Cloud-Native und angewandter KI.">
+    <meta name="author" content="Dipl.-Ing. Georg Öttl">
+    <meta name="keywords"
+        content="Georg Öttl, Dipl.-Ing. TU Graz, Security Governance, Risk Governance, Technical Leadership, Cyber Resilience, NIS2, ISO 27001, RKEG, CRA, Cloud Architecture, Compliance-as-Code, Information Security Manager, CISO, Kubernetes, DevOps, Microservices, SOX, DSGVO, KI, RPA">
+    <title>Dipl.-Ing. Georg Öttl | Security &amp; Risk Governance | Technical Leadership | Cyber Resilience</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 40px auto;
+            padding: 35px 40px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        header img {
+            max-width: 130px;
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            border: 3px solid #0f2b5c;
+        }
+
+        header h1 {
+            margin-top: 18px;
+            margin-bottom: 8px;
+            font-size: 2.4em;
+            color: #0f2b5c;
+            font-weight: 800;
+        }
+
+        header p.title {
+            font-size: 1.12em;
+            color: #1d4ed8;
+            font-weight: 600;
+            max-width: 780px;
+            margin: 6px auto 10px auto;
+            line-height: 1.48;
+        }
+
+        header p.org {
+            font-size: 1.05em;
+            color: #334155;
+            margin: 4px 0;
+        }
+
+        header p.location {
+            font-size: 0.95em;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        .header-actions {
+            margin-top: 20px;
+        }
+
+        .btn-download {
+            display: inline-block;
+            background-color: #0f2b5c;
+            color: #ffffff;
+            padding: 10px 22px;
+            border-radius: 6px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 2px 6px rgba(15, 43, 92, 0.2);
+        }
+
+        .btn-download:hover {
+            background-color: #1d4ed8;
+            color: #ffffff;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(29, 78, 216, 0.3);
+            text-decoration: none;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        section h2 {
+            font-size: 1.5em;
+            color: #0f2b5c;
+            border-bottom: 2px solid #0f2b5c;
+            padding-bottom: 6px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        section p,
+        section ul li {
+            font-size: 1.05em;
+            margin-bottom: 8px;
+        }
+
+        .contact ul,
+        .skills ul,
+        .languages ul,
+        .certifications ul,
+        .publications ul {
+            padding-left: 20px;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin: 14px 0 18px 0;
+        }
+
+        .cert-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid #0f2b5c;
+            border-radius: 8px;
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .cert-card.in-progress {
+            border-top-color: #1d4ed8;
+        }
+
+        .cert-badge {
+            display: inline-block;
+            align-self: flex-start;
+            font-size: 0.75em;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            padding: 3px 8px;
+            border-radius: 999px;
+            margin-bottom: 8px;
+            background: #dbeafe;
+            color: #0f2b5c;
+        }
+
+        .cert-card.in-progress .cert-badge {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .cert-card h3 {
+            font-size: 1.02em;
+            color: #0f2b5c;
+            margin: 0 0 6px 0;
+            line-height: 1.35;
+        }
+
+        .cert-card p {
+            font-size: 0.88em;
+            color: #475569;
+            margin: 0;
+            line-height: 1.45;
+        }
+
+        .training-note {
+            font-size: 0.96em;
+            color: #334155;
+            margin-top: 6px;
+        }
+
+        .contact ul li,
+        .skills ul li,
+        .languages ul li,
+        .certifications ul li,
+        .publications ul li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #1d4ed8;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #0f2b5c;
+            text-decoration: underline;
+        }
+
+        .summary p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #334155;
+        }
+
+        article {
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        article:last-child {
+            border-bottom: none;
+        }
+
+        article h3 {
+            font-size: 1.3em;
+            margin: 0 0 4px 0;
+            color: #0f2b5c;
+        }
+
+        article p.role-meta {
+            font-size: 1.05em;
+            color: #1d4ed8;
+            font-weight: 600;
+            margin: 2px 0 6px 0;
+        }
+
+        article p.role-period {
+            font-size: 0.9em;
+            color: #64748b;
+            margin: 0 0 10px 0;
+        }
+
+        article ul {
+            padding-left: 20px;
+            margin-top: 6px;
+        }
+
+        article ul li {
+            font-size: 1em;
+            margin-bottom: 6px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            header p.title {
+                font-size: 1em;
+            }
+
+            section h2 {
+                font-size: 1.3em;
+            }
+
+            .cert-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img src="me.jpeg" alt="Portrait von Dipl.-Ing. Georg Öttl">
+            <h1>Dipl.-Ing. Georg Öttl</h1>
+            <p class="title">Security &amp; Risk Governance | Technical Leadership | Cyber Resilience (NIS2, ISO 27001) | Cloud Architecture &amp; Compliance-as-Code | Dipl.-Ing. TU Graz</p>
+            <p class="org"><strong>Österreichische Gesundheitskasse (ÖGK)</strong> — Information Security Manager | Büro des CISO / IT- und Unternehmenssicherheit</p>
+            <p class="location">Graz, Steiermark, Österreich</p>
+            <div class="header-actions">
+                <a href="cv.pdf" class="btn-download" target="_blank">📄 Executive CV herunterladen (PDF)</a>
+            </div>
+        </header>
+
+        <section class="contact">
+            <h2>Kontakt</h2>
+            <address>
+                <ul>
+                    <li><strong>E-Mail:</strong> <a href="mailto:georg.oettl@gmail.com">georg.oettl@gmail.com</a></li>
+                    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/georgoettl" target="_blank">linkedin.com/in/georgoettl</a></li>
+                    <li><strong>Web:</strong> <a href="https://oettl.work">oettl.work</a></li>
+                </ul>
+            </address>
+        </section>
+
+        <section class="summary">
+            <h2>Über mich</h2>
+            <p>Als IT-Führungskraft, Softwarearchitekt und Information Security Manager (<strong>Dipl.-Ing. Telematik, TU Graz</strong>) verbinde ich über 20 Jahre Praxiserfahrung an der Schnittstelle von <strong>Security &amp; Risk Governance</strong>, <strong>Cyber Resilience (NIS2, ISO 27001)</strong> und <strong>Cloud-nativer Softwarearchitektur</strong>. Mein Fokus liegt auf dem Aufbau belastbarer ISMS-, Risiko- und Lieferanten-Governance-Strukturen im KRITIS-Umfeld (ÖGK: 12.000+ Mitarbeiter:innen, 7,4 Mio. Versicherte), der Leitung skalierbarer Engineering- und Plattform-Teams (120+ Services für 200+ Entwickler:innen) sowie der technischen Verankerung von Compliance-Kontrollen in Cloud- und Release-Landschaften (Compliance-as-Code, SOX, DSGVO). Ich schlage die Brücke zwischen strategischer Governance, technischer Umsetzungskraft und nachhaltiger Innovation.</p>
+        </section>
+
+        <section class="skills">
+            <h2>Fachkenntnisse &amp; Schwerpunkte</h2>
+            <ul>
+                <li><strong>Security &amp; Risk Governance:</strong> Enterprise-Risikomanagement &amp; Treatment-Workflows, InfoSec- &amp; Compliance-Richtlinien, bundesweites Drittparteien- &amp; Lieferanten-Risikomanagement, DSGVO / Privacy-by-Design, SOX-Audit-Kontrollen</li>
+                <li><strong>Cyber Resilience &amp; Standards:</strong> ISMS (ISO 27001 Manager &amp; Auditor, TÜV), Risikomanagement (TÜV Risikomanager:in, in Progress), EU NIS2, RKEG, Cyber Resilience Act (CRA), EU AI Act, KRITIS-Readiness, Hardware- &amp; Kryptographie-Grundlagen (IAIK, PKI, S/MIME)</li>
+                <li><strong>Cloud Architecture &amp; Compliance-as-Code:</strong> Verteilte Systeme, Microservices, Kubernetes (k8s), Docker, AWS, Microsoft Azure, Systemmigration &amp; Altsystem-Modernisierung, technisch verankerte Compliance- &amp; Release-Kontrollen, Prometheus Monitoring, SRE &amp; DevOps Enablement</li>
+                <li><strong>Technical Leadership &amp; Organisationsentwicklung:</strong> Disziplinäre und fachliche Teamleitung (Engineering- &amp; Plattform-Teams bis 10 Personen; Plattform-Enablement für 200+ Entwickler:innen / bis zu 30 agile Teams), Product Ownership (Scrum / Scaled Agile), Multi-Stakeholder-Governance</li>
+                <li><strong>Innovation, Angewandte KI &amp; Technologien:</strong> Robotic Process Automation (RPA-Plattformleitung), KI-gestützte Betrugserkennung (VPK-KI), Big-Data-Pipelines &amp; Anonymisierung, Golang, Python, Java, Maven, REST APIs, CI/CD, Test-Driven Development (TDD)</li>
+            </ul>
+        </section>
+
+        <section class="certifications">
+            <h2>Zertifizierungen &amp; Weiterbildung</h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <span class="cert-badge">Zertifiziert · TÜV</span>
+                    <h3>ISO 27001 ISMS Manager:in &amp; Auditor:in</h3>
+                    <p>Aufbau, Betrieb und Auditierung unternehmensweiter Informationssicherheits-Managementsysteme (ISO/IEC 27001).</p>
+                </div>
+                <div class="cert-card in-progress">
+                    <span class="cert-badge">In Progress · TÜV</span>
+                    <h3>Risikomanager:in (TÜV)</h3>
+                    <p>Strukturiertes Enterprise- &amp; IT-Risikomanagement, Risikobehandlung und nachhaltige Governance-Frameworks.</p>
+                </div>
+                <div class="cert-card">
+                    <span class="cert-badge">Zertifiziert</span>
+                    <h3>Certified Agile Test Driven Development (TDD)</h3>
+                    <p>Qualitätsgetriebene Softwareentwicklung, Testautomatisierung und nachhaltige Code-Architektur in agilen Teams.</p>
+                </div>
+            </div>
+            <p class="training-note"><strong>Executive-Weiterbildungen:</strong> Verhandeln nach Harvard (Coverdale) · Performance Management &amp; Coaching (Infonova) · EU-Forschungsprojekte beantragen und durchführen (TU Graz)</p>
+        </section>
+
+        <section class="experience">
+            <h2>Relevante Berufserfahrung</h2>
+
+            <article>
+                <h3>Österreichische Gesundheitskasse (ÖGK)</h3>
+                <p class="role-meta">Information Security Manager</p>
+                <p class="role-period">Mai 2025 – Heute | Büro des CISO / IT- und Unternehmenssicherheit | Graz / Wien</p>
+                <ul>
+                    <li><strong>Cyber Resilience &amp; Regulatory Readiness:</strong> Strategische und operative Compliance-Roadmaps für EU NIS2, RKEG, Cyber Resilience Act (CRA) und EU AI Act im KRITIS-Umfeld zum Schutz der Gesundheitsdaten von 7,4 Mio. Versicherten und 12.000+ Mitarbeiter:innen.</li>
+                    <li><strong>Cross-Carrier &amp; Supplier Risk Governance:</strong> Leitung einer 10-köpfigen sozialträgerübergreifenden Arbeitsgruppe aller österreichischen Sozialversicherungsträger; Konzeption und Verabschiedung der bundesweiten SV-Richtlinie zum Lieferanten- und Drittparteienmanagement.</li>
+                    <li><strong>Risk Governance &amp; Compliance Policies:</strong> Standardisierung konzernweiter InfoSec-Richtlinien, Etablierung strukturierter Risiko-Treatment-Workflows sowie Befähigung von Risk Owners über IT- und Fachbereiche hinweg.</li>
+                    <li><strong>Enterprise ISMS (ISO 27001):</strong> Aufbau und Operationalisierung des konzernweiten Information Security Management Systems im zentralen Büro des CISO <em>(ehemaliger Product Owner ISMS, Mai 2025 – August 2026)</em>.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Österreichische Gesundheitskasse (ÖGK)</h3>
+                <p class="role-meta">Innovationsmanager</p>
+                <p class="role-period">November 2020 – Mai 2025 | Geschäftsbereich 4 (FB-IT) | Graz</p>
+                <ul>
+                    <li><strong>Robotic Process Automation (RPATF):</strong> Initiativen- &amp; Projektleitung für Aufbau und Operationalisierung von RPA in der ÖGK; Gesamtkonzeption der Ablauf- und Aufbauorganisation sowie produktiver Rollout von 6 Software-Robotern (u. a. bundesweite Krankengeld-Auszahlungen an PowerBuilder-/COBOL-Altsystemen) aus einer 40+ Use-Case-Pipeline.</li>
+                    <li><strong>KI-gestützte Betrugserkennung (VPK-KI):</strong> Technische Leitung und stv. Projektleitung bei der Einführung eines datenorientierten Systems zur Erkennung von Abrechnungsauffälligkeiten in Vertragspartnerdaten inkl. Modellvalidierung und DSGVO-konformer Verarbeitung sensibler Massendaten.</li>
+                    <li><strong>Digitale Fabrik &amp; KI-Prototyping:</strong> Entwicklung der ersten agilen Blaupause in der ÖGK zur Integration agiler Methoden in bestehende ITIL- und IPMA-Prozesse sowie Konzeption interner KI-Demonstratoren (u. a. IT-Support-Chatbot).</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>DCCS IT Business Solutions</h3>
+                <p class="role-meta">Lead Developer &amp; Softwarearchitekt</p>
+                <p class="role-period">Juli 2020 – Oktober 2020 | Graz</p>
+                <ul>
+                    <li>Architekturmodernisierung nach Industriestandards; Konzeption einer containerbasierten Zielarchitektur für einen deutschen Tier-1-Automobilhersteller sowie Systemarchitektur und Projektkalkulation für ein Großprojekt.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Dynatrace</h3>
+                <p class="role-meta">Development Team Lead</p>
+                <p class="role-period">März 2019 – April 2020 | Graz</p>
+                <ul>
+                    <li><strong>Technical Leadership:</strong> Disziplinäre und fachliche Leitung sowie Aufbau eines agilen Engineering-Teams (bis zu 10 Software Engineers) am neuen Standort Graz; globale Release- und Projektkoordination mit Linz, Detroit und Danzig.</li>
+                    <li><strong>Cloud Architecture &amp; Modern Tooling:</strong> Etablierung skalierbarer Microservice-Architekturen auf Kubernetes / AWS für Lizenzmanagement und prädiktive Analytik; Einführung von Golang und Python für DevOps-Tooling.</li>
+                    <li><strong>Regulatory Governance &amp; Compliance-as-Code:</strong> Umsetzung technischer SOX-Compliance-Kontrollen, Release-Workflows und Audit-Dokumentation im Rahmen des NYSE-Börsengangs.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>ALP.Lab GmbH (Testregion für automatisiertes Fahren)</h3>
+                <p class="role-meta">Lead Product Developer &amp; Product Manager</p>
+                <p class="role-period">März 2018 – Februar 2019 | Graz</p>
+                <ul>
+                    <li>Gesamtverantwortung für Produktdefinition, Cloud-Architektur, Azure-Cost-Governance und Produktivstart der ALP.Lab Datenplattform auf Microsoft Azure in unter 12 Monaten.</li>
+                    <li>Automatisierte Big-Data-Pipelines zur Erfassung, Validierung und DSGVO-konformen Video-/Telemetrie-Anonymisierung für Fahrzeugflotten sowie Definition offener REST-APIs (<a href="https://github.com/ALPLab/alplabapis" target="_blank">github.com/ALPLab/alplabapis</a>) im Konsortium mit Magna Steyr, AVL List, Virtual Vehicle (ViF) und Joanneum Research.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>BearingPoint</h3>
+                <p class="role-meta">Development Team Lead / DevOps Enablement Lead</p>
+                <p class="role-period">Oktober 2010 – Februar 2018 | Graz / Unterpremstätten</p>
+                <ul>
+                    <li><strong>DevOps Enablement Lead:</strong> Aufbau und Leitung eines ~10-köpfigen Kernplattform-Teams für unternehmensweite Containerisierung; Betrieb und Migration von 120+ Entwicklungs- und Plattform-Services für 200+ Entwickler:innen in bis zu 30 agilen Teams.</li>
+                    <li><strong>Senior Engineer &amp; Technical Lead:</strong> Integrationsarchitektur und Auslieferung des Kernprodukts Infonova R6 in Telekommunikations-, Maut- und Broadcast-Infrastrukturen internationaler Kunden.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Technische Universität Graz &amp; Know-Center</h3>
+                <p class="role-meta">Wissenschaftlicher Mitarbeiter &amp; Java-Entwickler</p>
+                <p class="role-period">Februar 2006 – Oktober 2010 | Graz</p>
+                <ul>
+                    <li><strong>TU Graz (2009 – 2010):</strong> R&amp;D im EU-FP7-Forschungsprojekt TARGET; erfolgreiche Mit-Akquise von ~400.000 € EU-Fördermitteln für das <a href="https://cordis.europa.eu/project/id/258114/en" target="_blank">NextTell-Projekt</a>.</li>
+                    <li><strong>Know-Center (2006 – 2009):</strong> Java-Softwareentwicklung und NLP-Algorithmen im KnowMiner-Framework; Einführung der ersten automatisierten Maven-Build- und Release-Pipeline.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>IAIK TU Graz &amp; XiTrust Secure Technologies</h3>
+                <p class="role-meta">Projektmitarbeiter IT-Sicherheit, Tutor &amp; R&amp;D Engineer</p>
+                <p class="role-period">Februar 2003 – Februar 2006 | Graz</p>
+                <ul>
+                    <li><strong>IAIK TU Graz (2004 – 2006):</strong> Mitarbeit im IT-Sicherheitsteam von Univ.-Prof. Dr. Stefan Mangard an der Seitenkanal-Angriffsplattform (Differential Power Analysis / DPA) auf Smartcards und AES-Mikrocontroller (<a href="http://dpabook.iaik.tugraz.at/" target="_blank">dpabook.iaik.tugraz.at</a>); JCE-Kryptographie-Bibliotheken für FIPS-Hardware und Bürgerkarte; Tutor für Netzwerksicherheit und Betriebssysteme.</li>
+                    <li><strong>XiTrust Secure Technologies (2003 – 2004):</strong> Weiterentwicklung eines transparenten Java S/MIME-E-Mail-Sicherheitsproxys für KELAG sowie Basisarchitektur für sichere digitale Dokumentenablage und E-Signaturen.</li>
+                </ul>
+            </article>
+
+            <p><strong>Vollständiges Profil &amp; Netzwerk:</strong> <a href="https://www.linkedin.com/in/georgoettl" target="_blank">Dipl.-Ing. Georg Öttl @ LinkedIn</a></p>
+        </section>
+
+        <section class="education">
+            <h2>Ausbildung</h2>
+            <ul>
+                <li><strong>Dipl.-Ing. / MSc. Telematik (Computer Engineering)</strong> (1999 – 2008) | Technische Universität Graz<br>
+                    <small>Schwerpunkte: Informationssicherheit &amp; Kryptographie (Vorlesungen bei AES-Miterfinder Prof. Vincent Rijmen; Forschungsmitarbeit unter Univ.-Prof. Stefan Mangard), Wissensmanagement &amp; Angewandte KI, Signalverarbeitung</small></li>
+                <li><strong>Auslandsstudium Computer &amp; Information Sciences</strong> (2004) | Norwegian University of Science and Technology (NTNU, Trondheim)</li>
+            </ul>
+        </section>
+
+        <section class="publications">
+            <h2>Veröffentlichungen &amp; Vorträge</h2>
+            <ul>
+                <li><a href="https://promcon.io/2017-munich/talks/analyze-prometheus-metrics-like-a-data-scientist/" target="_blank">Analyze Prometheus Metrics like a Data Scientist</a> (PromCon München / Google)</li>
+                <li><a href="https://jax.de/devops-continuous-delivery/software-monitoring-mit-prometheus/" target="_blank">Softwaremonitoring mit Prometheus</a> (JAX Mainz/Berlin)</li>
+                <li><a href="https://jaxenter.de/devops-oettl-infonova-50400" target="_blank">DevOps mal ganz praktisch: Kollaborative Zusammenarbeit ist nur in einem Umfeld möglich, das Fehler erlaubt</a> (JAXenter)</li>
+                <li><a href="https://www.ots.si/Prejsnje_konference/OTS_2012/Povzetki.html" target="_blank">Lessons learned in distributed agile engineering on a large scale integration solution</a> (OTS Konferenz Maribor)</li>
+                <li><a href="https://www.iadisportal.org/digital-library/knowledge-discovery-using-the-knowminer-framework" target="_blank">Knowledge Discovery using the KnowMiner Framework</a> (IADIS)</li>
+                <li><a href="https://jaxenter.de/mesos-docker-coreos-wie-sie-builds-reproduzierbar-machen-30901" target="_blank">Mesos, Docker, CoreOS: Wie Sie Builds reproduzierbar machen</a> (JAXenter)</li>
+            </ul>
+        </section>
+
+        <section class="languages">
+            <h2>Sprachkenntnisse</h2>
+            <ul>
+                <li><strong>Deutsch:</strong> Muttersprache</li>
+                <li><strong>Englisch:</strong> Verhandlungssicher (Fließend)</li>
+                <li><strong>Französisch:</strong> Grundkenntnisse (A2)</li>
+            </ul>
+        </section>
+    </div>
+    <div style="display:none"><a href="https://graz.social/@goettl" rel="me">Mastodon</a></div>
+</body>
+
+</html>

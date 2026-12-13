@@ -1,0 +1,6 @@
+*.pdf
+!cv.pdf
+*.docx
+*.temp.html
+.vscode/
+.DS_Store
