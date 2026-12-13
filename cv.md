@@ -16,7 +16,7 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 - **Governance & Risiko:** Risikomanagement und Risikobehandlung, Richtlinien zur Informationssicherheit, Lieferanten- und Drittparteienmanagement, Notfallmanagement, Krisenübungen und BCM-ISMS-Integration, Datenschutz (DSGVO)
 - **Regulatorik & Standards:** NIS2, RKEG, Cyber Resilience Act, EU AI Act, ISO 27001 (ISMS), kritische Infrastruktur (KRITIS)
-- **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Personal- und Ergebnisverantwortung in Entwicklungs- und DevOps-Teams (bis zu 10 Personen, konzernweites DevOps für 300 Entwickler:innen und 100 im Betrieb); Projektbudgetverantwortung in Innovationsprojekten
+- **Zusammenarbeit & Führung:** Leitung einer Arbeitsgruppe über alle österreichischen Sozialversicherungsträger; Personal- und Ergebnisverantwortung in Entwicklungs- und DevOps-Teams (bis zu 15 Personen / 1–2 Teams; konzernweites DevOps für 300 Entwickler:innen und 100 im Betrieb); Projektbudgetverantwortung in Innovationsprojekten
 - **Technischer Hintergrund:** Cloud- und Container-Plattformen (Kubernetes, AWS, Azure), DevOps, Kontrollen im Release-Prozess (SOX), Kryptographie und Smartcards
 
 ---
@@ -40,7 +40,7 @@ Information Security Manager im Büro des CISO der Österreichischen Gesundheits
 
 ### Dynatrace
 #### Development Team Lead *(März 2019 – April 2020 | Graz)*
-- Aufbau und Leitung eines Entwicklungsteams mit bis zu 10 Personen am Standort Graz (Personal- und Ergebnisverantwortung).
+- Aufbau und Leitung von zeitweise zwei Entwicklungsteams mit in Summe bis zu 15 Personen am Standort Graz (Personal- und Ergebnisverantwortung).
 - Umsetzung technischer Kontrollen, Freigabeprozesse und Dokumentation für das SOX-Audit rund um den Börsengang an der NYSE.
 
 ### BearingPoint
