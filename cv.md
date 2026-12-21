@@ -18,16 +18,16 @@ Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene 
 ## Berufserfahrung
 
 ### Österreichische Gesundheitskasse (ÖGK)
-*November 2020 – heute | Graz / Österreich*
+*November 2020 – heute | Österreich*
 
-#### Information Security Manager *(seit Mai 2025 | Büro des CISO)*
+#### Information Security Manager *(seit Mai 2025 | Büro des CISO | Österreich)*
 - **Informationssicherheits-Risikomanagement (ISMS):** Verantwortung und Leitung des InfoSec-Risikomanagements im ISMS; Konzeption der ÖGK-weiten Risikomanagement-Richtlinie sowie weiterer Sicherheitsrichtlinien, Etablierung verbindlicher Risikobehandlungsprozesse mit Risikoeignern in IT und Fachbereichen sowie KI-/ML-gestützte Risikoplausibilisierung.
 - **Regulatorik (NIS2, RKEG, CRA & EU AI Act):** Steuerung und Umsetzung regulatorischer Sicherheitsanforderungen für eine wesentliche Einrichtung der kritischen Infrastruktur (7,4 Mio. Versicherte); Einführung einer neuen ÖGK-weiten NIS2-Richtlinie.
 - **Trägerübergreifende Führung & Lieferantenrisiko:** Leitung einer 10-köpfigen Arbeitsgruppe aller österreichischen Sozialversicherungsträger; Erarbeitung und Etablierung der gemeinsamen bundesweiten Richtlinie zum Lieferanten- und Drittparteien-Risikomanagement.
 - **Krisenstab (S6) & Business Continuity:** Funktion als S6 (IKT & Führungsunterstützung) im sozialversicherungsweiten Krisenstab und bei Krisenübungen; Integration von BCM in das ISMS.
 - **ISMS nach ISO 27001:** Mitwirkung an Aufbau und Operationalisierung des Informationssicherheits-Managementsystems der ÖGK, einschließlich Übernahme der Product-Owner-Rolle in der Aufbauphase.
 
-#### Innovationsmanager *(November 2020 – Mai 2025 | IT-Bereich)*
+#### Innovationsmanager *(November 2020 – Mai 2025 | IT-Bereich | Österreich)*
 - **Strategische Projektsteuerung & Executive Reporting:** Steuerung direkt bei der Generaldirektion angesiedelter Innovationsinitiativen mit direktem Executive Reporting.
 - **KI-gestützte Betrugserkennung & Datenschutz:** Technische Leitung und stv. Projektleitung für die KI-Erkennung von Abrechnungsauffälligkeiten inkl. Modellvalidierung und DSGVO-konformer Verarbeitung.
 - **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für den ÖGK-weiten RPA-Aufbau (6 Produktiv-Roboter aus 40+ Use Cases, u. a. bundesweite Krankengeld-Auszahlung); Konzeption des ersten agilen Vorgehensmodells der ÖGK (ITIL- & IPMA-integriert).
