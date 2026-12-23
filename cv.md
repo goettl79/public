@@ -1,6 +1,6 @@
 # Dipl.-Ing. Georg Öttl
 
-**Information Security & Cyber Resilience Leadership | ISMS (ISO 27001), NIS2 | Risk Governance, Cloud & KI**  
+**Information Security & Cyber Resilience Leadership | Softwarearchitekt | ISMS (ISO 27001), NIS2 | Risk Governance, Cloud & KI**  
 Graz, Österreich | georg.oettl@gmail.com  
 [linkedin.com/in/georgoettl](https://www.linkedin.com/in/georgoettl) | [oettl.work](https://oettl.work)
 
@@ -10,10 +10,10 @@ Graz, Österreich | georg.oettl@gmail.com
 
 Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene IT-Führungskraft (Dipl.-Ing. Telematik, TU Graz) mit über 20 Jahren Praxis an der Schnittstelle von Security Governance, Cloud-Architektur und Führung. Verwurzelt in Kryptographie und Hardwaresicherheit am ISEC (ehem. IAIK) der TU Graz, verbinde ich Informationssicherheits-Risikomanagement und regulatorische Umsetzung in einer wesentlichen Einrichtung der kritischen Infrastruktur (ÖGK) mit Engineering- und Plattformführung bei Dynatrace, BearingPoint und ALP.Lab.
 
-- **Security Governance & Risikomanagement:** Verantwortung für InfoSec-Risikomanagement im ISMS (ISO 27001 Manager & Auditor, TÜV), ISMS-Aufbau, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risiko, Krisenstab (S6) & BCM-Integration
-- **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG *(indirekt)*, EU AI Act, DSGVO, Wesentliche Einrichtung / KRITIS
+- **Security Governance, Risikomanagement & Regulatorik:** Verantwortung für InfoSec-Risikomanagement im ISMS (ISO 27001 Manager & Auditor, TÜV), ISMS-Aufbau, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risiko, Krisenstab (S6) & BCM-Integration; regulatorische Umsetzung für eine wesentliche Einrichtung der kritischen Infrastruktur – NIS2, RKEG *(indirekt)*, EU AI Act, DSGVO, KRITIS
+- **Softwarearchitektur & Engineering:** Architektenrollen als Lead Developer & Softwarearchitekt (DCCS) und Softwarearchitekt (TU Graz/Know-Center); Cloud- & Microservice-Architekturen auf Kubernetes/AWS/Azure bei Dynatrace, ALP.Lab und BearingPoint; 120+ Services, REST-APIs, Golang, Python, Java sowie DevOps- & Container-Plattformen
 - **Führung & Executive-Steuerung:** Disziplinäre Personal- und Ergebnisverantwortung für Engineering- und DevOps-Teams (Dynatrace, BearingPoint), Projektsteuerung auf Ebene der Generaldirektion mit direktem Executive Reporting, Budgetverantwortung, Leitung trägerübergreifender Arbeitsgruppen und Gremien
-- **Cloud, KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- & Betrugsanalyse, KI-Awareness-Schulungen, Datenschutz-Abstimmung (DSB/Juristen), Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Cloud/Container (Kubernetes, AWS, Azure), Kryptographie, PKI & Hardwaresicherheit
+- **KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- & Betrugsanalyse, KI-Awareness-Schulungen, Datenschutz-Abstimmung (DSB/Juristen), Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Kryptographie, PKI & Hardwaresicherheit
 
 ## Berufserfahrung
 
