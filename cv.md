@@ -11,7 +11,7 @@ Graz, Österreich | georg.oettl@gmail.com
 Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene IT-Führungskraft (Dipl.-Ing. Telematik, TU Graz) mit über 20 Jahren Praxis an der Schnittstelle von Security Governance, Cloud-Architektur und Führung. Verwurzelt in Kryptographie und Hardwaresicherheit am ISEC (ehem. IAIK) der TU Graz, verbinde ich Informationssicherheits-Risikomanagement und regulatorische Umsetzung in einer wesentlichen Einrichtung der kritischen Infrastruktur (ÖGK) mit Engineering- und Plattformführung bei Dynatrace, BearingPoint und ALP.Lab.
 
 - **Security Governance & Risikomanagement:** Verantwortung für InfoSec-Risikomanagement im ISMS (ISO 27001 Manager & Auditor, TÜV), ISMS-Aufbau, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risiko, Krisenstab (S6) & BCM-Integration
-- **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG *(indirekt)*, EU AI Act, DSGVO, US-SOX-Compliance (technische Kontrollen & Release-Governance), Wesentliche Einrichtung / KRITIS
+- **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG *(indirekt)*, EU AI Act, DSGVO, Wesentliche Einrichtung / KRITIS
 - **Führung & Executive-Steuerung:** Disziplinäre Personal- und Ergebnisverantwortung für Engineering- und DevOps-Teams (Dynatrace, BearingPoint), Projektsteuerung auf Ebene der Generaldirektion mit direktem Executive Reporting, Budgetverantwortung, Leitung trägerübergreifender Arbeitsgruppen und Gremien
 - **Cloud, KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- & Betrugsanalyse, KI-Awareness-Schulungen, Datenschutz-Abstimmung (DSB/Juristen), Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Cloud/Container (Kubernetes, AWS, Azure), Kryptographie, PKI & Hardwaresicherheit
 
@@ -35,7 +35,7 @@ Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene 
 ### Dynatrace
 #### Development Team Lead *(März 2019 – April 2020 | Graz)*
 - **Standort- & Teamführung:** Aufbau und disziplinäre Leitung agiler Engineering-Teams (Personal- und Ergebnisverantwortung) am Standort Graz; End-to-End-Delivery in der globalen *Digital Business Initiative* über Graz, Linz, Detroit und Gdańsk.
-- **SOX-Compliance (NYSE IPO) & Cloud-Architektur:** Etablierung technischer Compliance-Kontrollen, Release-Freigabeprozesse und Audit-Dokumentation für das US-SOX-Audit im Zuge des Börsengangs (NYSE IPO); Architektur von Microservices auf Kubernetes/AWS sowie Einführung von Golang und Python.
+- **Cloud-Architektur & Compliance-Mitarbeit:** Architektur von Microservices auf Kubernetes/AWS sowie Einführung von Golang und Python; Mitarbeit an technischen Compliance-Kontrollen, Release-Freigabeprozessen und Audit-Dokumentation für das US-SOX-Audit im Zuge des NYSE-Börsengangs.
 
 ### ALP.Lab GmbH
 #### Lead Product Developer & Product Manager *(März 2018 – Februar 2019 | Graz)*
