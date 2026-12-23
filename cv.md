@@ -1,6 +1,6 @@
 # Dipl.-Ing. Georg Öttl
 
-**Information Security & Cyber Resilience Leadership | ISMS (ISO 27001), NIS2 & CRA | Risk Governance, Cloud & KI**  
+**Information Security & Cyber Resilience Leadership | ISMS (ISO 27001), NIS2 | Risk Governance, Cloud & KI**  
 Graz, Österreich | georg.oettl@gmail.com  
 [linkedin.com/in/georgoettl](https://www.linkedin.com/in/georgoettl) | [oettl.work](https://oettl.work)
 
@@ -8,12 +8,12 @@ Graz, Österreich | georg.oettl@gmail.com
 
 ## Kurzprofil & Schwerpunkte
 
-Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene IT-Führungskraft (Dipl.-Ing. Telematik, TU Graz) mit über 20 Jahren Praxis an der Schnittstelle von Security Governance, Cloud-Architektur und disziplinärer Führung (bis zu 15 Direct Reports). Verwurzelt in Kryptographie und Hardwaresicherheit am ISEC (ehem. IAIK) der TU Graz, heute im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK) verantwortlich für das Informationssicherheits-Risikomanagement im ISMS (ISO 27001) sowie in der Umsetzung von NIS2, RKEG, Cyber Resilience Act (CRA) und EU AI Act für eine wesentliche Einrichtung der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte).
+Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene IT-Führungskraft (Dipl.-Ing. Telematik, TU Graz) mit über 20 Jahren Praxis an der Schnittstelle von Security Governance, Cloud-Architektur und Führung. Verwurzelt in Kryptographie und Hardwaresicherheit am ISEC (ehem. IAIK) der TU Graz, verantworte ich heute im Büro des CISO der Österreichischen Gesundheitskasse (ÖGK) das Informationssicherheits-Risikomanagement im ISMS (ISO 27001) und die Umsetzung von NIS2 und EU AI Act (RKEG indirekt) für eine wesentliche Einrichtung der kritischen Infrastruktur (12.000+ Mitarbeitende, 7,4 Mio. Versicherte).
 
 - **Security Governance & Risikomanagement:** Verantwortung für InfoSec-Risikomanagement im ISMS (ISO 27001 Manager & Auditor, TÜV), ISMS-Aufbau, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risiko, Krisenstab (S6) & BCM-Integration
-- **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG, Cyber Resilience Act (CRA), EU AI Act, DSGVO, US-SOX-Compliance (technische Kontrollen & Release-Governance), Wesentliche Einrichtung / KRITIS
+- **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG *(indirekt)*, EU AI Act, DSGVO, US-SOX-Compliance (technische Kontrollen & Release-Governance), Wesentliche Einrichtung / KRITIS
 - **Führung & Executive-Steuerung:** Disziplinäre Personal- und Ergebnisverantwortung (bis zu 15 Engineers bei Dynatrace; 10-köpfiges Plattform-Team bei BearingPoint), Projektsteuerung auf Ebene der Generaldirektion mit direktem Executive Reporting, Budgetverantwortung, Leitung einer trägerübergreifenden Arbeitsgruppe aller österreichischen Sozialversicherungsträger
-- **Cloud, KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- und Betrugsanalyse, Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Cloud- & Container-Architektur (Kubernetes, AWS, Azure, DevOps/SRE), Kryptographie, PKI & Hardwaresicherheit
+- **Cloud, KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- & Betrugsanalyse, KI-Awareness-Schulungen, Datenschutz-Abstimmung (DSB/Juristen), Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Cloud/Container (Kubernetes, AWS, Azure), Kryptographie, PKI & Hardwaresicherheit
 
 ## Berufserfahrung
 
@@ -21,16 +21,16 @@ Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene 
 *November 2020 – heute | Österreich*
 
 #### Information Security Manager *(seit Mai 2025 | Büro des CISO | Österreich)*
-- **Informationssicherheits-Risikomanagement (ISMS):** Verantwortung und Leitung des InfoSec-Risikomanagements im ISMS; Konzeption der ÖGK-weiten Risikomanagement-Richtlinie sowie weiterer Sicherheitsrichtlinien, Etablierung verbindlicher Risikobehandlungsprozesse mit Risikoeignern in IT und Fachbereichen sowie KI-/ML-gestützte Risikoplausibilisierung.
-- **Regulatorik (NIS2, RKEG, CRA & EU AI Act):** Steuerung und Umsetzung regulatorischer Sicherheitsanforderungen für eine wesentliche Einrichtung der kritischen Infrastruktur (7,4 Mio. Versicherte); Einführung einer neuen ÖGK-weiten NIS2-Richtlinie.
+- **Informationssicherheits-Risikomanagement (ISMS) & ISO 27001:** Verantwortung und Leitung des InfoSec-Risikomanagements im ISMS; ÖGK-weite Risikomanagement-Richtlinie und weitere Sicherheitsrichtlinien, verbindliche Risikobehandlungsprozesse mit Risikoeignern in IT und Fachbereichen, KI-/ML-gestützte Risikoplausibilisierung; ISMS-Aufbau/Operationalisierung (Product Owner in der Aufbauphase).
+- **Regulatorik (NIS2, RKEG indirekt & EU AI Act):** Steuerung und Umsetzung regulatorischer Sicherheitsanforderungen für eine wesentliche Einrichtung der kritischen Infrastruktur (7,4 Mio. Versicherte); neue ÖGK-weite NIS2-Richtlinie; indirekte RKEG-Mitwirkung.
 - **Trägerübergreifende Führung & Lieferantenrisiko:** Leitung einer 10-köpfigen Arbeitsgruppe aller österreichischen Sozialversicherungsträger; Erarbeitung und Etablierung der gemeinsamen bundesweiten Richtlinie zum Lieferanten- und Drittparteien-Risikomanagement.
 - **Krisenstab (S6) & Business Continuity:** Funktion als S6 (IKT & Führungsunterstützung) im sozialversicherungsweiten Krisenstab und bei Krisenübungen; Integration von BCM in das ISMS.
-- **ISMS nach ISO 27001:** Mitwirkung an Aufbau und Operationalisierung des Informationssicherheits-Managementsystems der ÖGK, einschließlich Übernahme der Product-Owner-Rolle in der Aufbauphase.
+- **KI-Governance, Awareness & Datenschutz:** Anlaufstelle EU AI Act (neu gegründete Arbeitsgruppe); KI-Awareness- & Compliance-Schulungen; Abstimmung mit Datenschutzbeauftragtem & Juristen des Datenschutzes.
 
 #### Innovationsmanager *(November 2020 – Mai 2025 | IT-Bereich | Österreich)*
 - **Strategische Projektsteuerung & Executive Reporting:** Steuerung direkt bei der Generaldirektion angesiedelter Innovationsinitiativen mit direktem Executive Reporting.
 - **KI-gestützte Betrugserkennung & Datenschutz:** Technische Leitung und stv. Projektleitung für die KI-Erkennung von Abrechnungsauffälligkeiten inkl. Modellvalidierung und DSGVO-konformer Verarbeitung.
-- **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für den ÖGK-weiten RPA-Aufbau (6 Produktiv-Roboter aus 40+ Use Cases, u. a. bundesweite Krankengeld-Auszahlung); Konzeption des ersten agilen Vorgehensmodells der ÖGK (ITIL- & IPMA-integriert).
+- **Prozessautomatisierung (RPA) & Agile Governance:** Projektleitung mit Budgetverantwortung für ÖGK-weiten RPA-Aufbau (6 Produktiv-Roboter aus 40+ Use Cases, u. a. Krankengeld-Auszahlung); erstes agiles Vorgehensmodell (ITIL/IPMA).
 
 <div class="page-break"></div>
 
