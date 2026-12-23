@@ -12,7 +12,7 @@ Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene 
 
 - **Security Governance & Risikomanagement:** Verantwortung für InfoSec-Risikomanagement im ISMS (ISO 27001 Manager & Auditor, TÜV), ISMS-Aufbau, Sicherheitsrichtlinien, Lieferanten- & Supply-Chain-Risiko, Krisenstab (S6) & BCM-Integration
 - **Regulatorik & Kritische Infrastruktur (AT/EU):** NIS2, RKEG *(indirekt)*, EU AI Act, DSGVO, US-SOX-Compliance (technische Kontrollen & Release-Governance), Wesentliche Einrichtung / KRITIS
-- **Führung & Executive-Steuerung:** Disziplinäre Personal- und Ergebnisverantwortung (bis zu 15 Engineers bei Dynatrace; 10-köpfiges Plattform-Team bei BearingPoint), Projektsteuerung auf Ebene der Generaldirektion mit direktem Executive Reporting, Budgetverantwortung, Leitung einer trägerübergreifenden Arbeitsgruppe aller österreichischen Sozialversicherungsträger
+- **Führung & Executive-Steuerung:** Disziplinäre Personal- und Ergebnisverantwortung für Engineering- und DevOps-Teams (Dynatrace, BearingPoint), Projektsteuerung auf Ebene der Generaldirektion mit direktem Executive Reporting, Budgetverantwortung, Leitung einer trägerübergreifenden Arbeitsgruppe aller österreichischen Sozialversicherungsträger
 - **Cloud, KI-Governance & Security-Automatisierung:** KI-gestützte Risiko- & Betrugsanalyse, KI-Awareness-Schulungen, Datenschutz-Abstimmung (DSB/Juristen), Security- & Compliance-Automatisierung (KI-Agenten, LLMs), Cloud/Container (Kubernetes, AWS, Azure), Kryptographie, PKI & Hardwaresicherheit
 
 ## Berufserfahrung
@@ -36,7 +36,7 @@ Information Security & Cyber Resilience Leader, Softwarearchitekt und erfahrene 
 
 ### Dynatrace
 #### Development Team Lead *(März 2019 – April 2020 | Graz)*
-- **Standort- & Teamführung:** Aufbau und disziplinäre Leitung von bis zu zwei agilen Engineering-Teams (bis zu 15 Software Engineers, Personal- und Ergebnisverantwortung) am Standort Graz; End-to-End-Delivery in der globalen *Digital Business Initiative* über Graz, Linz, Detroit und Gdańsk.
+- **Standort- & Teamführung:** Aufbau und disziplinäre Leitung agiler Engineering-Teams (Personal- und Ergebnisverantwortung) am Standort Graz; End-to-End-Delivery in der globalen *Digital Business Initiative* über Graz, Linz, Detroit und Gdańsk.
 - **SOX-Compliance (NYSE IPO) & Cloud-Architektur:** Etablierung technischer Compliance-Kontrollen, Release-Freigabeprozesse und Audit-Dokumentation für das US-SOX-Audit im Zuge des Börsengangs (NYSE IPO); Architektur von Microservices auf Kubernetes/AWS sowie Einführung von Golang und Python.
 
 ### ALP.Lab GmbH
